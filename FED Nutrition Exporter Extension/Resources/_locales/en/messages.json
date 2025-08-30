@@ -4,7 +4,7 @@
         "description": "The display name for the extension."
     },
     "extension_description": {
-        "message": "This is FED Nutrition Exporter Extension. You should tell us what your extension does here.",
+        "message": "The FED Nutrition Exporter Extension adds a button to open and run a shortcut to export nutrition data from the FED Nutrition website into Foodnoms.",
         "description": "Description of what the extension does."
     }
 }
