@@ -2,6 +2,12 @@
 
 A Safari extension that seamlessly integrates with the FEDFEDFED Nutrition website to export nutrition data directly to Foodnoms using Shortcuts.
 
+## Status
+
+> [!IMPORTANT]
+> The new FED mobile app does now directly allow adding nutrition data to Apple Health, so this tool is no longer needed. Additionally, I no longer use Fed.
+> Therefore, this project is archived.
+
 ## Overview
 
 The FED Nutrition Exporter automatically detects when you're viewing nutrition charts on the FED Nutrition website and adds a  download button that triggers a Shortcut to export the data to Foodnoms.
